@@ -1,0 +1,12 @@
+# Virtual environments
+.myvenv/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+dataset.ipynb
